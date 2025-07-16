@@ -1,0 +1,57 @@
+.start{
+    position: absolute;
+    top: 33vh;
+    right: 1vw;
+    width: 33vw;
+    height: 58vh;
+}
+.start-text {
+    top: 60vh !important;
+    margin-right: 5vw !important;
+}
+@media screen and (max-width : 1442px) {
+    .start{
+        right: 2vw;
+        width: 37vw;
+    }
+}
+@media screen and (max-width : 1025px) {
+    .start{
+        top :37vh;
+    }
+}
+@media screen and (max-width : 769px) {
+    .start{
+        top :43vh;
+    }
+    .start-text {
+        margin-right: 0 !important;
+        font-size:xx-small;
+    }
+
+}
+@media screen and (max-width : 426px) {
+    .start{
+        top: 138vh !important;
+        width: 90vw;
+        right: 5vw;
+    }
+    .start-text {
+        top: 140vh !important;
+        margin-right: 7vw !important;
+    }
+}
+@media screen and (max-width : 376px) {
+    .start{
+        top: 142vh !important;
+    }
+}
+@media screen and (max-width : 322px) {
+    .start{
+        top: 171vh !important;
+    }
+    .start-text {
+        top: 175vh !important;
+        margin-right: 7vw !important;
+    }
+}

@@ -1,0 +1,116 @@
+
+.btn-sign{
+    background-color: rgb(94 114 228) !important;
+    width: 23vw !important;
+    height: 6.5vh !important;
+}
+.span-sign{
+    color: rgb(94 114 228) !important;
+}
+.input-sign{
+    width: 23vw;
+    height: 6.5vh !important;
+}
+::placeholder {
+    opacity: 0.75 !important;
+}
+.sign-img{
+    height: 98vh;
+    width: 50vw;
+}
+.overlay{
+    position: absolute;
+    width: 50vw;
+    height: 98vh;
+    top: 0;
+    background: rgba(94, 114, 228,0.6) !important;
+}
+#navbarNavAltMarkup{
+    margin-left: 7vw !important;
+}
+.nav-sign{
+    position: absolute;
+    top: 5vh;
+    height: 8vh;
+    /* padding-left: 10vw !important; */
+    left: 10vw;
+    width: 70vw;
+    background-color: rgba(245, 245, 245, 0.9);
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    z-index: 1000;
+}
+/* ToggleSwitch.css */
+.toggle {
+    position: relative;
+    width: 60px;
+    height: 30px;
+    background-color: #ccc;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.toggle::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.toggle.active {
+    background-color:  rgba(94, 114, 228);
+}
+
+.toggle.active::before {
+    transform: translateX(30px);
+}
+
+@media screen and (max-width : 1025px) {
+    #navbarNavAltMarkup{
+    margin-left: -2vw !important;
+}
+}
+@media screen and (max-width : 769px) {
+    .navbar-toggler{
+        margin-left: 17vw !important;
+        
+    }
+    .navbar-nav{
+        background-color: whitesmoke;
+        width: 50vw;
+        height: 50vh;
+        padding-top: 20vh;
+        border-radius: 8%;
+    }
+    
+}
+
+@media screen and (max-width : 426px) {
+    .sign-img{
+        width: 90vw;
+        margin-top: 5vh;
+    }
+    .overlay{
+        width: 90vw;
+        margin-top: 5vh;
+    }
+
+    .form input{
+        width: 80%;
+    }
+    
+    
+}   
+
+
+
+
+
+
+
+

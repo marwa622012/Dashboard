@@ -1,0 +1,24 @@
+.navbar{
+    width: 78vw;
+    position: absolute;
+    left: 20vw;
+    top: 2vh;
+    /* background-color: rgb(218, 222, 244); */
+    color: white;
+}
+@media screen and (max-width : 1442px) {
+    .navbar{
+        width: 73vw;
+    }
+}
+@media screen and (max-width : 769px) {
+    .navbar{
+        left: 5vw;
+    }
+}
+@media screen and (max-width : 426px) {
+    .navbar{
+        left: 5vw;
+        width: 95vw;
+    }
+}

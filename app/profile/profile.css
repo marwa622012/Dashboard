@@ -1,0 +1,105 @@
+.profile-img{
+    background-image: url('/images/images/profile-layout-header.jpg') !important;
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+}
+.profile-shadow{
+    width: 100vw;
+    height: 40vh;
+    top: 0;
+    background: rgba(94, 114, 228,0.6) !important;
+}
+.profile-base{
+    height: 152vh;
+    width: 100vw;
+    position: relative;
+    background-color: whitesmoke;
+    overflow: hidden;
+}
+.public{
+    position: absolute;
+    top: 32vh;
+    left: 19.5vw;
+    width: 79vw;
+    height: 16vh;
+    background-color: white;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.team-1{
+    width: 5vw;
+    height: 5vw;
+}
+
+.terms{
+    position: fixed;
+    left: 19.5vw;
+    /* bottom: -52vh; */
+    bottom: 0;
+    /* right: 0; */
+}
+.terms-2{
+    position: fixed;
+    bottom: 0vh;
+    right: 5vw;
+}
+.switcher-container {
+display: flex;
+gap: 10px;
+position: relative;
+}
+
+.highlight {
+height: 100%;
+top: 0;
+left: 0;
+width: 0;
+background-color: antiquewhite;
+transition: all 0.3s ease;
+z-index: 0;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px ;
+
+}
+.switcher-container button {
+position: relative;
+z-index: 1;
+}
+@media screen and (max-width : 769px) {
+    .public{
+        left: 2.5vw;
+        width: 95vw;
+        width: 95vw;
+    }
+    .profile-base{
+        height: 180vh !important;
+    }
+    .terms{
+        left: 5vw;
+    }
+    .terms-2{
+        right: 15vw;
+    }
+}
+@media screen and (max-width : 426px) {
+    .public{
+        width: 95vw;
+        height: 34vh;
+    }
+    .pub-text{
+        width: 70vw;
+    }
+    .profile-base{
+        height: 300vh !important;
+    }
+    .team-1{
+        width: 12vw;
+        height: 12vh;
+        margin-left: 10vw !important;
+    }
+}
+@media screen and (max-width : 321px) {
+    .switcher-container{
+        width: 80vw !important;
+        gap: 3px;
+    }
+}

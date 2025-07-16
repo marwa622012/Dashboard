@@ -1,0 +1,93 @@
+.signup{
+    height:140vh !important;
+    overflow-x: hidden;
+}
+.signup-img{
+    height: 65vh;
+    background-image: url('/images/images/signup-cover.jpg');
+    background-size: cover;
+    background-position: top;
+}
+.signup-shadow{
+    position: absolute;
+    width: 100vw;
+    height: 65vh;
+    top: 0;
+    background: rgba(0, 0 , 0 ,0.4) !important;
+}
+.list-signup{
+    margin-left: 27vw;
+}
+.signup-text{
+    font-size: 55px;
+    font-weight: 700;
+}
+.signup-parag{
+    top: 22vh !important;
+}
+.signup-form{
+    width: 27vw;
+    height: 75vh;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    background-color: white;
+    position: absolute;
+    top: 40vh;
+    left: 35vw;
+}
+.signup-footer{
+    top: 120vh;
+    left: 30vw;
+}
+.icons{
+    width: 4vw;
+    height: 4vw;
+    margin-left: 5vw;
+    cursor: pointer;
+}
+.input-signup{
+    width: 24vw;
+    height: 6.5vh !important;
+}
+@media screen and (max-width : 1025px) {
+    .signup-form{
+        width: 50vw;
+        left: 25vw;
+    }
+    .icons{
+        width: 8vw;
+        height: 8vh;
+        margin-left: 10vw;
+    }
+    .input-signup{
+        width: 45vw;
+    }
+    .signup-footer{
+        left: 22vw;
+    }
+}
+@media screen and (max-width : 769px) {
+    .signup-footer{
+        left: 10vw;
+    }
+}
+@media screen and (max-width : 426px) {
+    .signup-form{
+        width: 80vw;
+        left: 10vw;
+        height: 85vh;
+    }
+    .input-signup{
+        width: 70vw;
+    }
+    .signup-footer{
+        font-size: x-small;
+        margin-top: 10vh;
+        left: 2vw;
+    }
+}
+@media screen and (max-width : 326px) {
+    .signup-form{
+        width: 90vw;
+        left: 5vw;
+    }
+}

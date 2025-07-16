@@ -1,0 +1,68 @@
+.side-logo{
+    width: 2.5vw;
+    height: 5vh;
+}
+li{
+    font-size: 1rem;;
+    font-weight: 500;
+}
+.side {
+width: 17vw;
+height: 98%;
+margin: 2vh;
+box-shadow: 0 0 5px #e9ecef;
+position: absolute;
+left: 0;
+top: 0;
+background-color: white;
+transition: transform 0.3s ease-in-out;
+}
+.sidebar-toggle-btn {
+    position: fixed;
+    top: 5vh;
+    right: 10vw !important;
+    background: none;
+    border: none;
+    z-index: 10000;
+    display: none;
+    color: #fff;
+    margin-left: 3vw;
+}
+
+.sidebar-close-btn {
+    display: none;
+    text-align: right;
+    padding: 10px;
+}
+
+/* استايل الميديا للشاشات الصغيرة */
+@media screen and (max-width: 991px) {
+    .side {
+    display: none;
+    width: 260px;
+    height: 100%;
+    z-index: 9999;
+    background-color: white;
+  }
+
+  .side.show {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+  }
+
+  .sidebar-toggle-btn {
+    display: block;
+  }
+
+  .sidebar-close-btn {
+    display: block;
+  }
+
+  .side-logo {
+    width: 40px;
+    height: 40px;
+  }
+}
+

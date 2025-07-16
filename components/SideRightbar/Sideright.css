@@ -1,0 +1,99 @@
+.sideright-button{
+    position: absolute;
+    right: 10px !important;
+    bottom: 10px !important;
+    width: 2vw;
+    height: 2vh;
+    border-radius: 50%;
+    background-color:white !important;
+    border: 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+.sideright{
+    height: 100vh;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 24vw;
+    background-color: rgb(218, 222, 244);
+    /* background-color: transparent; */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+}
+.test{
+    width: 25px;
+    height: 25px;
+    /* background-color: purple !important; */
+    background-color: transparent;
+}
+.test1{
+    background: linear-gradient(to right, #825ee4, #5e72e4);
+    /* background-color:  !important; */
+} 
+.test2{
+    background-color: black !important;
+}
+.test3{
+        background: linear-gradient(to right, #11cdef, #1171ef);
+}
+.test4{
+    background: linear-gradient(to right, #2dcecc,  #2dce89);
+}
+.test5{
+    background: linear-gradient(to right, #fbb140,  #fb6340);
+}
+.test6{
+    background: linear-gradient(to right, #f56036,  #f5365c);
+}
+.test7{
+    color:#642ff5 ;
+    border: 1px solid #642ff5 !important;
+    width: 9.5vw;
+}
+.test8{
+        background: linear-gradient(to right, #825ee4, #5e72e4);
+    width: 9.5vw;
+}
+.view{
+    /* color: #642ff5 !important; */
+    font-weight: 600 !important;
+    background-color: transparent !important;
+    /* border: 2px solid #642ff5 !important; */
+}
+.dark-blue{
+    background-color: rgb(31, 62, 114)!important;
+}
+.toggle {
+    position: relative;
+    width: 60px;
+    height: 30px;
+    background-color: #ccc;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.toggle::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.toggle.active {
+    background-color:rgba(94, 114, 228);
+}
+
+.toggle.active::before {
+    transform: translateX(30px);
+}
+
+@media screen and (max-width : 1442px) {
+    
+}

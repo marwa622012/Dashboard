@@ -1,0 +1,42 @@
+.edit-profile{
+    position: absolute;
+    left: 19.5vw;
+    width: 50vw;
+    top: 50vh;
+    height: 95vh;
+    background-color: white;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.profile-setting{
+    background-color: rgb(94 114 228);
+    width: 7vw;
+}
+@media screen and (max-width : 1025px) {
+    .profile-setting{
+        width: 9vw;
+    }
+}
+@media screen and (max-width : 769px) {
+    .edit-profile{
+        left: 3vw;
+        width: 59vw;
+        height: 120vh;
+    }
+    .profile-setting{
+        width: 11vw;
+    }
+}
+@media screen and (max-width : 426px) {
+    .edit-profile{
+        top: 69vh;
+        width: 94vw;
+    }
+    .profile-setting{
+        width: 22vw !important;
+    }
+}
+@media screen and (max-width : 321px) {
+    .profile-setting{
+        width: 30vw !important;
+    }
+}

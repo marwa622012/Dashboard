@@ -1,0 +1,115 @@
+.new-div{
+    width: 18.4vw;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+
+}
+.news{
+    position: absolute;
+    top: 15vh;
+    left: 20vw;
+    /* background-color: white; */
+
+}
+.wallet{
+    background: linear-gradient(to right, #825ee4, #5e72e4);
+    width: 3vw;
+    height: 3vw;
+    text-align: center;
+    padding-top: 1vh;
+    color: white;
+}
+.heart{
+    background: linear-gradient(to right, #f56036,  #f5365c);
+    width: 3vw;
+    height: 3vw;
+    text-align: center;
+    padding-top: 1vh;
+    color: white;
+}
+.card{
+    background: linear-gradient(to right, #2dcecc,  #2dce89);
+    width: 3vw;
+    height: 3vw;
+    text-align: center !important;
+    padding-top: 1.3vh;
+    color: white;
+    padding-left: .5vw;
+}
+.cart{
+    background: linear-gradient(to right, #fbb140,  #fb6340);
+    width: 3vw;
+    height: 3vw;
+    text-align: center !important;
+    padding-top: 1vh;
+    color: white;
+    /* padding-left: .5vw; */
+}
+@media screen and (max-width : 1442px) {
+    .new-div{
+        width: 17vw !important;
+    }
+}
+@media screen and (max-width : 1025px) {
+    .new-div{
+        width: 17.5vw !important;
+    }
+}
+@media screen and (max-width : 769px) {
+    .news{
+        left: 5vw;
+    }
+    .new-div{
+        width: 20.6vw !important;
+    }
+    .card{
+        width: 6vw !important;
+        height: 6vh !important;
+    }
+    .heart{
+        width: 6vw !important;
+        height: 6vh !important;
+    }
+    .cart{
+        width: 6vw !important;
+        height: 6vh !important;
+    }
+    .wallet{
+        width: 6vw !important;
+        height: 6vh !important;
+    }
+    
+
+}
+@media screen and (max-width : 426px) {
+    .new-div{
+        width: 41vw !important;
+        margin-bottom: 3vh;
+    }
+    .news{
+        display: flex;
+        flex-wrap: wrap;
+        top: 25vh !important;
+    }
+}
+@media screen and (max-width : 321px) {
+    .new-div{
+        width: 87vw !important;
+    }
+        .card{
+        width: 7vw !important;
+        height: 7vh !important;
+    }
+    .heart{
+        width: 7vw !important;
+        height: 7vh !important;
+    }
+    .cart{
+        width: 7vw !important;
+        height: 7vh !important;
+    }
+    .wallet{
+        width: 7vw !important;
+        height: 7vh !important;
+    }
+}

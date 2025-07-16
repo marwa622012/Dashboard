@@ -1,0 +1,41 @@
+.table1{
+    left : 20vw;
+    top: 12vh;
+    width: 78vw;
+    height: 69vh;
+    background-color: white;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.icon-table{
+    width: 2vw;
+    height: 2vw;
+}
+@media screen and (max-width : 1445px) {
+    .table1{
+        overflow-x: scroll;
+    }
+}
+@media screen and (max-width : 769px) {
+    .table1{
+        left:5vw;
+        width: 90vw;
+        height: 70vh;
+        top: 16vh;
+    }
+}
+@media screen and (max-width : 426px) {
+    .table1{
+        left:5vw;
+        width: 90vw;
+        height: 100vh;
+        top: 20vh;
+    }
+}
+@media screen and (max-width : 326px) {
+    .table1{
+        /* left:5vw;
+        width: 90vw;
+        height: 100vh; */
+        top: 25vh;
+    }
+}

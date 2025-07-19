@@ -12,7 +12,7 @@ const setLight = () => setTheme('light');
 
 return (
     <ThemeContext.Provider value={{  theme, setDark, setLight }}>
-    {children}
+        {children}
     </ThemeContext.Provider>
 );
 }

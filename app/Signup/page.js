@@ -6,8 +6,8 @@ export default function Signup() {
         <div className='signup'>
                 <div className='signup-img rounded-4 position-relative'>
         <div className='position-absolute signup-shadow'></div>
-            <div className='position-absolute d-flex ms-3 pt-4 d-none d-lg-block'>
-                <h6 className='text-white ms-5 ps-5'>Argon Dashboard 2</h6>
+            <div className='position-absolute d-flex ms-3 pt-4  d-md-block'>
+                <h6 className='text-white ms-5 ps-5 d-md-block d-none'>Argon Dashboard 2</h6>
                 <ul className='list-unstyled d-flex list-signup'>
                     <Link className='link-underline link-underline-opacity-0 text-white' href="/Dashboard" ><li className='me-5'>Dashboard</li></Link>
                     <Link  className='link-underline link-underline-opacity-0 text-white' href="/profile"><li className='me-5'>Profile</li></Link>
@@ -23,9 +23,9 @@ export default function Signup() {
                 <div className='signup-form rounded-4'>
                     <h5 className='text-center py-4'>Register with</h5>
                     <div className=' icons d-flex '>
-                        <img className='me-5 border p-3 rounded' src='/images/images/icons8-facebook-logo-48.png'/>
-                        <img className='me-5 border p-3 rounded' src='/images/images/icons8-apple-50.png'/>
-                        <img className='me-5 border p-3 rounded' src='/images/images/icons8-google-48.png'/>
+                        <img className='me-lg-5 me-4 border p-3 rounded' src='/images/images/icons8-facebook-logo-48.png'/>
+                        <img className='me-lg-5 me-4 border p-3 rounded' src='/images/images/icons8-apple-50.png'/>
+                        <img className='me-lg-5 me-4 border p-3 rounded' src='/images/images/icons8-google-48.png'/>
                     </div>
                     <p className='text-center py-3'>or</p>
                     <input className=' rounded mb-3  border border-secondary input-signup  mx-4 opacity-75 p-2' type='text' placeholder='Name'/><br/>
@@ -44,7 +44,7 @@ export default function Signup() {
                 </div>
             </div>
         </div>
-        <div className=' position-absolute  opacity-75 signup-footer d-none d-md-block' >
+                <div className=' position-absolute  opacity-75 signup-footer d-none d-md-block' >
                     <span className='me-5'>Company </span>
                     <span className='me-5'>About Us </span>
                     <span className='me-5'>Team </span>
@@ -52,7 +52,7 @@ export default function Signup() {
                     <span className='me-5'>Blog </span>
                     <span className='me-5'>Pricing</span>
                 </div>
-                <p className='signup-footer position-absolute mt-5 pt-5 opacity-75 d-none d-md-block'>Copyright © 2025 Argon Dashboard 2 by Creative Tim.Distributed by ThemeWagon</p>
+                {/* <p className='signup-footer position-absolute mt-5 pt-5 opacity-75 d-none d-md-block'>Copyright © 2025 Argon Dashboard 2 by Creative Tim.Distributed by ThemeWagon</p> */}
         </div>
     )
 }

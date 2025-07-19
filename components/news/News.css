@@ -92,7 +92,15 @@
         top: 25vh !important;
     }
 }
-@media screen and (max-width : 321px) {
+@media screen and (max-width : 369px) and (min-width : 321px) {
+    .new-div{
+        width: 87vw !important;
+    }
+    /* .news{
+        
+    } */
+}
+@media screen and (max-width : 320px) {
     .new-div{
         width: 87vw !important;
     }

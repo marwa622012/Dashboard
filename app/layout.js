@@ -1,9 +1,10 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import 'bootstrap/dist/css/bootstrap.min.css';
-
+import { NavProvider } from '../components/Context/NavContext';
 import { PageTitleProvider } from "@/components/Context/ThemeContext";
 import { ThemeProvider } from "@/components/Context/Themeprovider";
+import { DarkProvider } from "@/components/Context/DarkContext";
 
 
 const geistSans = Geist({
@@ -26,11 +27,15 @@ export default function RootLayout({ children }) {
     <html lang="en">
       
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <DarkProvider >
         <ThemeProvider >
-        <PageTitleProvider>
-        {children}
-        </PageTitleProvider>
+          <PageTitleProvider>
+            <NavProvider>
+              {children}
+            </NavProvider>
+          </PageTitleProvider>
         </ThemeProvider >
+        </DarkProvider>
       </body>
     </html>
   );

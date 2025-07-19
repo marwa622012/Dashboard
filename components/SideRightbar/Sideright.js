@@ -4,11 +4,8 @@ import './Sideright.css';
 import { useTheme } from '../Context/Themeprovider';
 import { Star } from 'lucide-react';
 import Link from 'next/link';
-
-
-
-
-
+import { useNavContext } from '../Context/NavContext';
+import { useDarkContext } from '../Context/DarkContext';
 
 export default function Sideright() {
 const [isOpen, setIsOpen] = useState(false);
@@ -16,16 +13,36 @@ const [isSidebarOpen, setSidebarOpen] = useState(false);
 const { setDark, setLight, theme } = useTheme();
 const [active, setActive] = useState(false);
 const [active1, setActive1] = useState(false);
+const { background,setbackground } = useNavContext();
+const { darkMode, toggleTheme } = useDarkContext(); 
 
-
-
+const handleToggle = () => {
+    setbackground(!background);
+};
+const handleClick = () => {
+setActive(!active);     
+handleToggle();         
+};
+const handleToggle2 = () => {
+    const newActive = !active1;
+    setActive1(newActive);
+    
+    if (newActive !== darkMode) {
+    toggleTheme();
+    }
+};
 return (
     <div
     className=""
-    // onBlur={() => setIsOpen(false)}
-    onBlur={() => setTimeout(() => setSidebarOpen(false), 100)}
+        // tabIndex={0}
+        // onBlur={() => setIsOpen(false)}
+    // onBlur={() => setTimeout(() => setSidebarOpen(false), 1000)}
+    onBlur={(e) => {
+    if (!e.currentTarget.contains(e.relatedTarget)) {
+    setTimeout(() => setSidebarOpen(false), 1000);
+}
+}}
 
-    // tabIndex={0}
     >
     <button
         onClick={() => setIsOpen(!isOpen)}
@@ -55,17 +72,15 @@ return (
             </div>
             <div className='d-flex justify-content-between mt-4'>
                 <h6>Navbar Fixed</h6>
-                <div
-                        className={`toggle ${active ? "active" : ""}`}
-                        onClick={() => setActive(!active)}
-                    ></div>
-            </div>
+                <div className={`toggle ${active ? "active" : ""}`}
+                        onClick={handleClick} ></div>
+                </div>
             <hr/>
             <div className='d-flex justify-content-between mt-3'>
                 <h6>Light / Dark</h6>
                 <div
                         className={`toggle ${active1 ? "active" : ""}`}
-                        onClick={() => setActive1(!active1)}
+                        onClick={ handleToggle2 }
                     ></div>
                 </div>
                 <button className='w-100 mt-4 rounded py-2 view text-primary-emphasis border border-dark'>View documentation</button>

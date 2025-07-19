@@ -20,8 +20,7 @@ export default function Table() {
                 <Sidebar />
                 <Navbar />
                 <Sideright />
-                
-                <div className="card shadow table1 rounded-4 position-absolute">
+                <div className="mt-5 shadow table1 rounded-4 position-absolute">
                     <h5 className="ms-4 pt-4">Authors table</h5>
                 <div className="card-body ms-1">
             <table className="table mb-0">

@@ -1,0 +1,19 @@
+.page-shell-card {
+    position: absolute;
+    left: 20vw;
+    top: 22vh;
+    width: 78vw;
+    min-height: 40vh;
+    background-color: white;
+    padding: 2rem 2rem 2.5rem;
+    z-index: 1;
+}
+
+@media screen and (max-width: 769px) {
+    .page-shell-card {
+        left: 5vw;
+        width: 90vw;
+        top: 26vh;
+        padding: 1.25rem;
+    }
+}

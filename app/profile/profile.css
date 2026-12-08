@@ -31,29 +31,21 @@
     height: 5vw;
 }
 
-.terms{
-    position: fixed;
-    left: 19.5vw;
-    /* bottom: -52vh; */
-    bottom: 0;
-    /* right: 0; */
-}
-.terms-2{
-    position: fixed;
-    bottom: 0vh;
-    right: 5vw;
-}
 .switcher-container {
 display: flex;
 gap: 10px;
 position: relative;
 }
 
+/* Starts hidden: it is placed under the button that was clicked. Without this
+   it showed as an empty pill floating next to the name before the first click. */
 .highlight {
 height: 100%;
 top: 0;
 left: 0;
 width: 0;
+opacity: 0;
+pointer-events: none;
 background-color: antiquewhite;
 transition: all 0.3s ease;
 z-index: 0;
@@ -68,16 +60,9 @@ z-index: 1;
     .public{
         left: 2.5vw;
         width: 95vw;
-        width: 95vw;
     }
     .profile-base{
         height: 180vh !important;
-    }
-    .terms{
-        left: 5vw;
-    }
-    .terms-2{
-        right: 15vw;
     }
 }
 @media screen and (max-width : 426px) {

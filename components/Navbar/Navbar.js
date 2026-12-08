@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import './Navbar.css'
-import { usePageTitle } from "@/components/Context/ThemeContext";
+import { usePageTitle } from "@/components/Context/PageTitleContext";
 import { useNavContext } from '../Context/NavContext';
 
 export default function Navbar() {
@@ -16,8 +16,8 @@ return (
             </div>
             <div className='fw-bold'>{ pageTitle }</div>
         </div>
-        <div>
-        <input className='rounded border-0 p-2' type='text' placeholder='      Type here...'></input>
+        <div className='navbar-actions'>
+        <input className='rounded border-0 p-2' type='search' aria-label='Search' placeholder='Type here...' />
         <Link className='link-underline link-underline-opacity-0 ms-4 text-white' href='/Signin'>Sign In</Link>
         </div>
     </div>

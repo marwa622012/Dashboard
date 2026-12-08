@@ -39,3 +39,18 @@
         top: 25vh;
     }
 }
+.details-card{
+    left: 20vw;
+    top: 16vh;
+    width: 78vw;
+    min-height: 60vh;
+    background-color: white;
+    padding-bottom: 2rem;
+}
+@media screen and (max-width : 769px) {
+    .details-card{
+        left: 5vw;
+        width: 90vw;
+        top: 20vh;
+    }
+}

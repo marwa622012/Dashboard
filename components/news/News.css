@@ -27,7 +27,7 @@
     padding-top: 1vh;
     color: white;
 }
-.card{
+.news-card{
     background: linear-gradient(to right, #2dcecc,  #2dce89);
     width: 3vw;
     height: 3vw;
@@ -62,7 +62,7 @@
     .new-div{
         width: 20.6vw !important;
     }
-    .card{
+    .news-card{
         width: 6vw !important;
         height: 6vh !important;
     }
@@ -104,7 +104,7 @@
     .new-div{
         width: 87vw !important;
     }
-        .card{
+        .news-card{
         width: 7vw !important;
         height: 7vh !important;
     }

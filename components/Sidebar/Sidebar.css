@@ -2,8 +2,8 @@
     width: 2.5vw;
     height: 5vh;
 }
-li{
-    font-size: 1rem;;
+.side li{
+    font-size: 1rem;
     font-weight: 500;
 }
 .side {
@@ -19,16 +19,14 @@ transition: transform 0.3s ease-in-out;
 }
 .sidebar-toggle-btn {
     position: fixed;
-    top: 5vh;
-    right: 10vw !important;
+    top: 4vh;
+    right: 5vw;
     background: none;
     border: none;
-    z-index: 10000;
+    z-index: 10001;
     display: none;
     color: #fff;
-    margin-left: 3vw;
 }
-
 .sidebar-close-btn {
     display: none;
     text-align: right;
@@ -65,4 +63,3 @@ transition: transform 0.3s ease-in-out;
     height: 40px;
   }
 }
-

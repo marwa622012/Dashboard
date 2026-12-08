@@ -1,15 +1,14 @@
 'use client';
 import {
-  LineChart,
-  Line,
-  XAxis,
-  YAxis,
   CartesianGrid,
   Tooltip,
   ResponsiveContainer,
   Area,
   AreaChart,
+  XAxis,
+  YAxis,
 } from 'recharts';
+import './Chart.css'
 
 const data = [
   { name: 'Apr', value: 50 },
@@ -22,7 +21,6 @@ const data = [
   { name: 'Nov', value: 260 },
   { name: 'Dec', value: 520 },
 ];
-import './Chart.css'
 
 export default function SalesOverviewChart() {
   return (
